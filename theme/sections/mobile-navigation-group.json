@@ -1,0 +1,16 @@
+{
+  "name": "Mobile navigation",
+  "type": "aside",
+  "sections": {
+    "mobile-navigation": {
+      "type": "mobile-navigation",
+      "settings": {
+        "main_nav": "main-menu",
+        "mobile_nav_scheme": "2"
+      }
+    }
+  },
+  "order": [
+    "mobile-navigation"
+  ]
+}
